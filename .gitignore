@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+id_rsa*
+secrets.*
+token*
+*.log
+
